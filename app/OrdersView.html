@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Common stylesheet -->
+        <link rel="stylesheet" href="style/CommonStyle.css">
+        <!-- OrdersView stylesheet -->
+        <link rel="stylesheet" href="style/OrdersViewStyle.css">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- Inter -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <!-- IBM Plex Mono -->
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+        <!-- viewport -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- SocketIO -->
+        <script src="https://cdn.socket.io/4.8.1/socket.io.min.js" integrity="sha384-mkQ3/7FUtcGyoppY6bz/PORYoGqOl7/aSUMn2ymDOJcapfS6PHqxhRTMh1RR0Q6+" crossorigin="anonymous"></script>
+        <!-- Live order updates -->
+        <script async src="scripts/OrderManager.js"></script>
+    </head>
+
+    <body id="orders-view">
+        <header id="header_orders-view">
+            <img class="logo-icon" src="assets/mister-logo.svg">
+            <h1 class="logo">Purr & Pour</h1>
+        </header>
+        <div id="barista-statistics-container">
+            <div class="barista-stat">
+                <h1>Completed</h1>
+                <h2 id="barista-stat-orders-completed">0</h2>
+            </div>
+            <div class="barista-stat">
+                <h1>Avg. Wait</h1>
+                <h2 id="barista-stat-avg-wait">00:00</h2>
+            </div>
+        </div>
+        <div id="order-list"></div>
+    </body>
+</html>

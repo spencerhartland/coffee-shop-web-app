@@ -1,0 +1,90 @@
+/* New Spirit Font Family */
+
+/* Regular */
+@font-face {
+    font-family: "New Spirit";
+    src: url("/fonts/new-spirit-regular.otf");
+    font-weight: 400;
+}
+
+/* Medium */
+@font-face {
+    font-family: "New Spirit";
+    src: url("/fonts/new-spirit-medium.otf");
+    font-weight: 500;
+}
+
+/* Semi-bold */
+@font-face {
+    font-family: "New Spirit";
+    src: url("/fonts/new-spirit-semi-bold.otf");
+    font-weight: 600;
+}
+
+/* Bold */
+@font-face {
+    font-family: "New Spirit";
+    src: url("/fonts/new-spirit-bold.otf");
+    font-weight: 700;
+}
+
+:root {
+    --primary-background: #8275D1;
+    --secondary-background: #D9C385;
+    --primary-foreground: #F3EBC9;
+    --secondary-foreground: #19061A;
+    --tertiary-foreground: #D9C6F1;
+}
+
+/* Mister Slay logo */
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+    margin-top: 24px;
+    gap: 8px;
+}
+
+.logo-icon {
+    width: 64px;
+    margin: auto;
+    margin-bottom: 0px;
+}
+
+.logo {
+    font-family: "New Spirit";
+    font-weight: 600;
+    font-size: 32px;
+    margin-top: 0px;
+}
+
+/* Simple Button */
+
+.simple-button {
+    font-family: "Inter";
+    font-size: 12px;
+    font-weight: 500;
+
+    color: var(--primary-foreground);
+    background-color: var(--secondary-foreground);
+
+    border: none;
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    padding: 6px 12px 6px 12px;
+}
+
+.simple-button:hover {
+    color: var(--secondary-foreground);
+    background-color: var(--primary-foreground);
+}
+
+.simple-button:active {
+    color: var(--secondary-foreground);
+    background-color: var(--secondary-background);
+}

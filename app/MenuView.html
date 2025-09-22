@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Common stylesheet -->
+        <link rel="stylesheet" href="style/CommonStyle.css">
+        <!-- MenuView stylesheet -->
+        <link rel="stylesheet" href="style/MenuViewStyle.css">
+        <!-- Font: Inter -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <!-- viewport -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Cart logic -->
+        <script async src="scripts/CartManager.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo-container">
+                <img class="logo-icon" src="assets/mister-logo.svg">
+                <h1 class="logo">Purr & Pour</h1>
+            </div>
+        </header>
+
+        <div id="order-status"></div>
+
+        <form id="order-form">
+            <fieldset>
+                <legend>Who is this order for?</legend>
+                <input type="text" id="name-field" placeholder="Name" required>
+            </fieldset>
+            <fieldset>
+                <legend>What would you like?</legend>
+                <div class="menu">
+                    <div class="menu-item">
+                        <label>The Mister Slay</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">Lavender espresso martini. Vegan.</p>
+                            <button type="button" class="simple-button" onclick="addItem('The Mister Slay', 'drink')">+ Add to Order</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <label>The Milo</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">Lime mint lemonade swirled with house-made blueberry simple syrup. Vegan.</p>
+                            <button type="button" class="simple-button" onclick="addItem('The Milo', 'drink')">+ Add to Order</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <label>The Suki</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">Peach cobbler latte with cookie crumble. Vegan.</p>
+                            <button type="button" class="simple-button" onclick="addItem('The Suki', 'drink')">+ Add to Order</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <label>The Tay</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">Caramel almond butter latte with sweet cold foam. Vegan without cold foam.</p>
+                            <button type="button" class="simple-button" onclick="addItem('The Tay', 'drink')">+ Add to Order</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <label>WhiskerDoodle Cookie</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">House-made snickerdoodle cookie with a twist.</p>
+                            <button type="button" class="simple-button" onclick="addItem('WhiskerDoodle Cookie', 'food')">+ Add to Order</button>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <label>Claw-vocado Toast</label>
+                        <div class="menu-item-details">
+                            <p class="menu-item-description">Avocado toast on artisanal sourdough bread. Finished with chia seeds, tajin, and lemon spritz.</p>
+                            <button type="button" class="simple-button" onclick="addItem('Claw-vocado Toast', 'food')">+ Add to Order</button>
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend id="cart-title"></legend>
+                <div id="cart"></div>
+                <button type="submit" class="simple-button" id="place-order-button">Place Order</button>
+            </fieldset>
+        </form>
+    </body>
+</html>

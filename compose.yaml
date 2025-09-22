@@ -1,0 +1,14 @@
+services:
+  client:
+    build: ./app
+    container_name: purrandpour_client
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+
+  server:
+    build: ./api
+    container_name: purrandpour_server
+    expose:
+      - "5000"

@@ -1,0 +1,83 @@
+#orders-view {
+    background: #f5f5f5;
+    color: #0c0c0c;
+}
+
+#barista-statistics-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 16px;
+}
+
+.barista-stat {
+    font-family: "IBM Plex Mono", monospace;
+    text-align: center;
+}
+
+.barista-stat > h1 {
+    font-size: 14px;
+    margin: 0px;
+}
+
+.barista-stat > h2 {
+    font-size: 28px;
+    margin: 0px;
+}
+
+#order-list {
+    width: 65%;
+    max-width: 400;
+    margin: auto;
+}
+
+.order-list-item {
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.order-list-item > h1 {
+    font-family: 'Inter';
+    font-size: 20px;
+    padding: 2px 8px 2px 8px;
+    background: #0c0c0c;
+    color: #f5f5f5;
+}
+
+.complete-order-button-container {
+    width: 100%;
+    text-align: right;
+    margin-bottom: 8px;
+}
+
+.order-item {
+    padding-left: 8px;
+    margin-bottom: 16px;
+}
+
+.order-item > h2 {
+    font-size: 18px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+.order-item > p {
+    font-size: 12px;
+    margin: 0px 0px 4px 16px;
+}
+
+.timestamp {
+    font-size: 14px;
+    padding-left: 8px;
+}
+
+.list-end-indicator {
+    background: #0c0c0c;
+    height: 2px;
+}
+
+#header_orders-view {
+    width: fit-content;
+    margin: auto;
+    text-align: center;
+}
